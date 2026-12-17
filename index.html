@@ -6,29 +6,33 @@
 <title>Mis XV Años - Ruth Alfaro Arenas</title>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Pinyon+Script&family=Montserrat:wght@300;400;500&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
 <style>
-:root{--ice:#EAF3FB;--sky:#B9D6EE;--blue:#7FA9D1;--deep:#2B4A6C;--ink:#1F3550;--muted:#4D6682;--silver:#C3CAD4;
---metal:linear-gradient(135deg,#fff 0%,#c3cad4 30%,#f4f7fb 50%,#98a3b3 75%,#e6ebf2 100%);--ease:cubic-bezier(.25,1,.5,1)}
+:root{--ice:#FBF1F1;--sky:#F0CFD3;--blue:#CF959E;--deep:#8B4A5A;--ink:#4A2A34;--muted:#8A6570;--silver:#D8C2C5;
+--metal:linear-gradient(135deg,#fff 0%,#e8c9c9 30%,#fbeeee 50%,#c99a9f 75%,#f3dede 100%);--ease:cubic-bezier(.25,1,.5,1)}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{width:100%;font-family:'Montserrat',sans-serif;background:var(--ice);color:var(--ink);overflow-x:hidden;scroll-behavior:smooth}
-.star{background:url('data:image/svg+xml;utf8,<svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 0C12 5.5 16.5 10 22 10C16.5 10 12 14.5 12 20C12 14.5 7.5 10 2 10C7.5 10 12 5.5 12 0Z" fill="%23ffffff" stroke="%237FA9D1" stroke-width=".8"/></svg>') center/contain no-repeat}
+.star{background:url('data:image/svg+xml;utf8,<svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 0C12 5.5 16.5 10 22 10C16.5 10 12 14.5 12 20C12 14.5 7.5 10 2 10C7.5 10 12 5.5 12 0Z" fill="%23ffffff" stroke="%23CF959E" stroke-width=".8"/></svg>') center/contain no-repeat}
+/* idioma */
+.lang{position:fixed;top:16px;right:16px;z-index:2500;display:flex;align-items:center;border:1px solid rgba(139,74,90,.35);border-radius:30px;background:rgba(255,255,255,.8);backdrop-filter:blur(6px);padding:3px;cursor:pointer;box-shadow:0 6px 16px rgba(139,74,90,.2);font-family:'Cinzel',serif;font-size:12px;letter-spacing:2px;font-weight:600;color:var(--deep)}
+.lang span{padding:7px 12px;border-radius:24px;transition:all .4s var(--ease)}
+.lang span.act{background:linear-gradient(135deg,#8B4A5A,#A8657A);color:#fff}
 /* música */
-.music{position:fixed;bottom:26px;right:26px;width:50px;height:50px;border-radius:50%;border:none;background:var(--metal);box-shadow:0 8px 22px rgba(43,74,108,.35);z-index:2000;cursor:pointer;display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;transition:all .6s var(--ease)}
+.music{position:fixed;bottom:26px;right:26px;width:50px;height:50px;border-radius:50%;border:none;background:var(--metal);box-shadow:0 8px 22px rgba(139,74,90,.35);z-index:2000;cursor:pointer;display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;transition:all .6s var(--ease)}
 body.on .music{opacity:1;visibility:visible}
 .music svg{width:18px;height:18px;fill:var(--deep)}
 /* sobre */
-#env{position:fixed;inset:0;background:radial-gradient(circle at 50% 30%,#dcebf8,#8fb4d8 70%,#5f89b3);z-index:1000;display:flex;flex-direction:column;align-items:center;justify-content:center;transition:opacity 1.2s,visibility 1.2s}
+#env{position:fixed;inset:0;background:radial-gradient(circle at 50% 30%,#fbe4e6,#e3aab2 70%,#c4818c);z-index:1000;display:flex;flex-direction:column;align-items:center;justify-content:center;transition:opacity 1.2s,visibility 1.2s}
 #env.out{opacity:0;visibility:hidden;pointer-events:none}
 .env-txt{text-align:center;margin-bottom:46px;animation:fl 4s ease-in-out infinite;position:relative;z-index:10}
 .env-tag{font-family:'Cinzel',serif;font-size:14px;letter-spacing:8px;color:#fff;text-transform:uppercase}
-.env-title{font-family:'Pinyon Script',cursive;font-size:clamp(54px,15vw,80px);color:#fff;line-height:1.2;text-shadow:0 2px 14px rgba(43,74,108,.45)}
+.env-title{font-family:'Pinyon Script',cursive;font-size:clamp(54px,15vw,80px);color:#fff;line-height:1.2;text-shadow:0 2px 14px rgba(139,74,90,.45)}
 .ew{position:relative;cursor:pointer;transition:transform .6s var(--ease);z-index:10}
 .ew:hover{transform:translateY(-8px)}
-.envelope{position:relative;width:320px;height:210px;background:#fff;box-shadow:0 18px 40px rgba(31,53,80,.3);border-radius:2px}
-.envelope::before{content:'';position:absolute;top:0;right:0;border-right:160px solid #F2F7FC;border-top:105px solid transparent;border-bottom:105px solid #F2F7FC;z-index:2}
-.envelope::after{content:'';position:absolute;top:0;left:0;border-left:160px solid #E4EDF7;border-top:105px solid transparent;border-bottom:105px solid #E4EDF7;z-index:2}
-.flap{position:absolute;top:0;left:0;border-left:160px solid transparent;border-right:160px solid transparent;border-top:115px solid #D3E1F0;transform-origin:top;transition:transform .9s var(--ease);z-index:4;filter:drop-shadow(0 4px 6px rgba(0,0,0,.1))}
+.envelope{position:relative;width:320px;height:210px;background:#fff;box-shadow:0 18px 40px rgba(74,42,52,.3);border-radius:2px}
+.envelope::before{content:'';position:absolute;top:0;right:0;border-right:160px solid #FDF4F4;border-top:105px solid transparent;border-bottom:105px solid #FDF4F4;z-index:2}
+.envelope::after{content:'';position:absolute;top:0;left:0;border-left:160px solid #F8E6E8;border-top:105px solid transparent;border-bottom:105px solid #F8E6E8;z-index:2}
+.flap{position:absolute;top:0;left:0;border-left:160px solid transparent;border-right:160px solid transparent;border-top:115px solid #EFCFD3;transform-origin:top;transition:transform .9s var(--ease);z-index:4;filter:drop-shadow(0 4px 6px rgba(0,0,0,.1))}
 .ew.open .flap{transform:rotateX(180deg);z-index:1}
-.seal{position:absolute;top:90px;left:50%;transform:translateX(-50%);width:46px;height:46px;border-radius:50%;background:var(--metal);z-index:5;box-shadow:0 4px 14px rgba(43,74,108,.4);transition:all .5s}
+.seal{position:absolute;top:90px;left:50%;transform:translateX(-50%);width:46px;height:46px;border-radius:50%;background:var(--metal);z-index:5;box-shadow:0 4px 14px rgba(139,74,90,.4);transition:all .5s}
 .ew.open .seal{opacity:0;transform:translateX(-50%) scale(.4)}
 .hint{margin-top:38px;font-size:11px;letter-spacing:4px;text-transform:uppercase;color:var(--deep);background:rgba(255,255,255,.75);padding:6px 16px;border-radius:20px;animation:pulse 2.5s infinite;position:relative;z-index:10}
 @keyframes pulse{50%{opacity:.5}}
@@ -38,8 +42,8 @@ body.on .music{opacity:1;visibility:visible}
 body.on #main{display:flex;animation:fi 2s both}
 @keyframes fi{from{opacity:0}}
 .sec{width:100%;padding:100px 20px;display:flex;flex-direction:column;align-items:center;text-align:center;position:relative;overflow:hidden}
-.light{background:linear-gradient(180deg,#F3F8FD,#DCEAF7)}
-.blue{background:linear-gradient(160deg,#A9CBE8,#7FA9D1 60%,#9BBFE0);color:var(--ink)}
+.light{background:linear-gradient(180deg,#FEF6F6,#F6DEE0)}
+.blue{background:linear-gradient(160deg,#EBC1C6,#D8A0A8 60%,#E6B8BD);color:var(--ink)}
 .sec>*{position:relative;z-index:2}
 .sec>.sp{position:absolute;z-index:1;pointer-events:none;animation:tw 2.6s infinite ease-in-out}
 @keyframes tw{0%,100%{opacity:0;transform:scale(.3) rotate(0)}50%{opacity:.95;transform:scale(1.15) rotate(90deg)}}
@@ -51,7 +55,7 @@ body.on #main{display:flex;animation:fi 2s both}
 /* tipografía */
 .tag{font-family:'Cinzel',serif;font-size:14px;letter-spacing:5px;text-transform:uppercase;color:var(--deep);font-weight:600;margin-bottom:22px}
 .script{font-family:'Pinyon Script',cursive;font-size:clamp(58px,16vw,92px);line-height:1.1;margin-bottom:18px}
-.shine{background:linear-gradient(100deg,#2B4A6C 0%,#2B4A6C 38%,#fff 50%,#2B4A6C 62%,#2B4A6C 100%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sh 4s linear infinite}
+.shine{background:linear-gradient(100deg,#8B4A5A 0%,#8B4A5A 38%,#fff 50%,#8B4A5A 62%,#8B4A5A 100%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sh 4s linear infinite}
 @keyframes sh{from{background-position:120% 0}to{background-position:-120% 0}}
 .ttl{font-family:'Cinzel',serif;font-size:14px;letter-spacing:3px;text-transform:uppercase;color:var(--deep);font-weight:600;margin-bottom:12px;line-height:1.5}
 .big{font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:500;line-height:1.3;margin-bottom:6px}
@@ -59,16 +63,16 @@ body.on #main{display:flex;animation:fi 2s both}
 .nm{font-family:'Pinyon Script',cursive;font-size:46px;line-height:1.3}
 .ico{width:34px;height:34px;margin-bottom:16px;stroke:var(--deep);fill:none;stroke-width:1.4}
 /* pergamino */
-.scroll{width:100%;max-width:520px;margin:22px auto;position:relative;filter:drop-shadow(0 14px 22px rgba(31,53,80,.22))}
-.rod{height:20px;border-radius:10px;background:linear-gradient(#fff,#a9b3c1 45%,#eef2f8 60%,#8996a8);position:relative}
+.scroll{width:100%;max-width:520px;margin:22px auto;position:relative;filter:drop-shadow(0 14px 22px rgba(74,42,52,.22))}
+.rod{height:20px;border-radius:10px;background:linear-gradient(#fff,#c9a3a8 45%,#f7ebec 60%,#b08990);position:relative}
 .rod::before,.rod::after{content:'';position:absolute;top:-3px;width:14px;height:26px;border-radius:7px;background:var(--metal)}
 .rod::before{left:-6px}.rod::after{right:-6px}
-.paper{height:0;overflow:hidden;margin:0 14px;background:linear-gradient(180deg,#F7FAFE,#E2EDF8 50%,#F3F8FD);border-left:1px solid var(--silver);border-right:1px solid var(--silver)}
+.paper{height:0;overflow:hidden;margin:0 14px;background:linear-gradient(180deg,#FFF9F9,#F7E3E5 50%,#FDF4F4);border-left:1px solid var(--silver);border-right:1px solid var(--silver)}
 .pin{opacity:0}
 .rs{position:absolute;width:13px;height:13px;z-index:5;pointer-events:none;animation:rs 1.3s ease-out forwards}
 @keyframes rs{0%{opacity:0;transform:scale(.3)}25%{opacity:1}100%{opacity:0;transform:translate(var(--dx),26px) scale(1.1) rotate(180deg)}}
 .pc{padding:34px 24px;display:flex;flex-direction:column;align-items:center;text-align:center;position:relative}
-.pc::after{content:'';position:absolute;inset:8px;border:1px solid rgba(127,169,209,.55);pointer-events:none}
+.pc::after{content:'';position:absolute;inset:8px;border:1px solid rgba(207,149,158,.55);pointer-events:none}
 .paper::after{content:''}
 /* calendario */
 .cal{width:100%;max-width:310px;margin:16px auto 8px}
@@ -76,8 +80,8 @@ body.on #main{display:flex;animation:fi 2s both}
 .grid{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
 .ch{font-size:11px;font-weight:500;color:var(--blue);padding-bottom:8px}
 .cd{font-family:'Cormorant Garamond',serif;font-size:19px;aspect-ratio:1;display:flex;align-items:center;justify-content:center}
-.cd.on{background:var(--metal);border-radius:50%;font-weight:600;color:var(--ink);box-shadow:0 0 0 3px rgba(127,169,209,.45),0 4px 14px rgba(43,74,108,.35);animation:glow 2s infinite}
-@keyframes glow{50%{box-shadow:0 0 0 7px rgba(127,169,209,.15),0 4px 18px rgba(43,74,108,.5)}}
+.cd.on{background:var(--metal);border-radius:50%;font-weight:600;color:var(--ink);box-shadow:0 0 0 3px rgba(207,149,158,.45),0 4px 14px rgba(139,74,90,.35);animation:glow 2s infinite}
+@keyframes glow{50%{box-shadow:0 0 0 7px rgba(207,149,158,.15),0 4px 18px rgba(139,74,90,.5)}}
 /* cuenta atrás */
 .cdw{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:10px auto 6px}
 .ci{background:rgba(255,255,255,.55);border:1px solid var(--silver);padding:13px 8px;min-width:66px;border-radius:2px}
@@ -87,10 +91,10 @@ body.on #main{display:flex;animation:fi 2s both}
 .tm{font-family:'Cormorant Garamond',serif;font-size:34px;font-weight:500;color:var(--deep);margin-top:14px}
 .ev{font-family:'Cormorant Garamond',serif;font-size:25px;font-style:italic;color:var(--muted)}
 /* botones */
-.btn{display:inline-block;background:linear-gradient(135deg,#2B4A6C,#41668f);color:#fff;padding:16px 32px;font-family:'Montserrat',sans-serif;font-size:12px;font-weight:500;letter-spacing:3px;text-transform:uppercase;text-decoration:none;border:none;cursor:pointer;border-radius:2px;margin-top:26px;position:relative;overflow:hidden;transition:transform .4s,box-shadow .4s}
+.btn{display:inline-block;background:linear-gradient(135deg,#8B4A5A,#A8657A);color:#fff;padding:16px 32px;font-family:'Montserrat',sans-serif;font-size:12px;font-weight:500;letter-spacing:3px;text-transform:uppercase;text-decoration:none;border:none;cursor:pointer;border-radius:2px;margin-top:26px;position:relative;overflow:hidden;transition:transform .4s,box-shadow .4s}
 .btn::after{content:'';position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);animation:sw 3.2s infinite}
 @keyframes sw{to{left:140%}}
-.btn:hover{transform:translateY(-3px);box-shadow:0 10px 20px rgba(43,74,108,.3)}
+.btn:hover{transform:translateY(-3px);box-shadow:0 10px 20px rgba(139,74,90,.3)}
 /* mapa */
 .map{width:100%;max-width:460px;height:280px;margin:18px auto 0;border:1px solid var(--silver);overflow:hidden}
 .map iframe{width:100%;height:100%;border:0}
@@ -100,14 +104,14 @@ body.on #main{display:flex;animation:fi 2s both}
 .gl{font-family:'Cinzel',serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--muted);margin-top:22px}
 /* form */
 .fg{width:100%;max-width:400px;margin:0 auto 18px}
-.inp{width:100%;padding:16px 0;background:transparent;border:none;border-bottom:1px solid rgba(43,74,108,.3);color:var(--ink);font-family:'Montserrat',sans-serif;font-size:15px;outline:none;text-align:center}
+.inp{width:100%;padding:16px 0;background:transparent;border:none;border-bottom:1px solid rgba(139,74,90,.3);color:var(--ink);font-family:'Montserrat',sans-serif;font-size:15px;outline:none;text-align:center}
 .inp:focus{border-bottom-color:var(--deep)}
 textarea.inp{resize:vertical;min-height:90px}
 select.inp{appearance:none;text-align-last:center;cursor:pointer}
-.tk{width:100%;max-width:360px;margin:20px auto;background:#fff;padding:44px 24px;border:1px solid var(--silver);box-shadow:0 14px 36px rgba(31,53,80,.15);position:relative}
+.tk{width:100%;max-width:360px;margin:20px auto;background:#fff;padding:44px 24px;border:1px solid var(--silver);box-shadow:0 14px 36px rgba(74,42,52,.15);position:relative}
 .tk::before,.tk::after{content:'';position:absolute;top:60%;width:24px;height:24px;border-radius:50%;background:var(--ice);transform:translateY(-50%)}
 .tk::before{left:-12px}.tk::after{right:-12px}
-.foot{width:100%;padding:36px 20px 80px;text-align:center;background:var(--ink);font-size:10px;letter-spacing:4px;text-transform:uppercase;color:#9bbbdc}
+.foot{width:100%;padding:36px 20px 80px;text-align:center;background:var(--ink);font-size:10px;letter-spacing:4px;text-transform:uppercase;color:#e8b9c0}
 /* destellos globales */
 #gs{position:fixed;inset:0;pointer-events:none;z-index:1500;overflow:hidden}
 .fs{position:absolute;bottom:-30px;opacity:0;animation:up linear infinite}
@@ -120,14 +124,20 @@ select.inp{appearance:none;text-align-last:center;cursor:pointer}
 <body>
 <audio id="bg" src="assets/song.mp3" loop></audio>
 <div id="gs"></div>
-<button class="music" onclick="toggleMusic()" aria-label="Controlar música">
+
+<!-- Selector de idioma (visible en el sobre y en la invitación) -->
+<div class="lang" id="lang" onclick="toggleLang()" role="button" tabindex="0" aria-label="Idioma / Language">
+<span data-l="es">ES</span><span data-l="en">EN</span>
+</div>
+
+<button class="music" onclick="toggleMusic()" aria-label="Music">
 <svg id="ip" style="display:none" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
 <svg id="ia" viewBox="0 0 24 24"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg></button>
 
 <div id="env">
-<div class="env-txt"><div class="env-tag">Mis XV Años</div><h1 class="env-title">Ruth Alfaro</h1></div>
+<div class="env-txt"><div class="env-tag" data-i="envTag">Mis XV Años</div><h1 class="env-title">Ruth Alfaro</h1></div>
 <div class="ew" onclick="openEnv(event)"><div class="flap"></div><div class="seal"></div><div class="envelope"></div></div>
-<div class="hint">Tocar para abrir</div>
+<div class="hint" data-i="hint">Tocar para abrir</div>
 </div>
 
 <main id="main">
@@ -135,23 +145,23 @@ select.inp{appearance:none;text-align-last:center;cursor:pointer}
 <!-- Portada -->
 <section class="sec light">
 <svg class="ico a zm d1" viewBox="0 0 24 24"><path d="M12 2l2.4 6.9L21 9l-5.5 4.3L17 21l-5-3.9L7 21l1.5-7.7L3 9l6.6-.1z" stroke-linejoin="round"/></svg>
-<div class="tag a up d1">Mis XV Años</div>
+<div class="tag a up d1" data-i="envTag">Mis XV Años</div>
 <h1 class="script shine a zm d2">Ruth Alfaro Arenas</h1>
 <div class="scroll a zm d3"><div class="rod"></div><div class="paper"><div class="pin"><div class="pc">
-<p class="serif">"Con la bendición de Dios y el amor de toda mi familia, me siento increíblemente feliz de haber llegado a este momento tan especial en mi vida.<br><br>Ahora comienza un nuevo camino que conduce a un mundo de sueños y esperanzas, los cuales, con fe, humildad y esperanza, deseo hacer realidad."</p>
+<p class="serif" data-i="quote"></p>
 </div></div></div><div class="rod"></div></div>
 </section>
 
 <!-- Fecha -->
 <section class="sec blue">
 <svg class="ico a zm d1" viewBox="0 0 24 24"><path d="M7 3v3M17 3v3M4 9h16M5 6h14a1 1 0 011 1v12a1 1 0 01-1 1H5a1 1 0 01-1-1V7a1 1 0 011-1z" stroke-linejoin="round" stroke-linecap="round"/></svg>
-<div class="ttl a up d1">Será un honor contar con tu presencia el</div>
+<div class="ttl a up d1" data-i="honor">Será un honor contar con tu presencia el</div>
 <div class="scroll a zm d2"><div class="rod"></div><div class="paper"><div class="pin"><div class="pc">
-<div class="big" style="font-size:38px">Sábado 17 de Abril</div>
+<div class="big" style="font-size:38px" data-i="dateBig">Sábado 17 de Abril</div>
 <div class="big" style="font-size:24px;color:var(--blue);letter-spacing:2px">2027</div>
-<div class="cal"><div class="cm">Abril</div>
+<div class="cal"><div class="cm" data-i="month">Abril</div>
 <div class="grid">
-<div class="ch">D</div><div class="ch">L</div><div class="ch">M</div><div class="ch">M</div><div class="ch">J</div><div class="ch">V</div><div class="ch">S</div>
+<div class="ch" data-wd="0"></div><div class="ch" data-wd="1"></div><div class="ch" data-wd="2"></div><div class="ch" data-wd="3"></div><div class="ch" data-wd="4"></div><div class="ch" data-wd="5"></div><div class="ch" data-wd="6"></div>
 <div></div><div></div><div></div><div></div>
 <div class="cd">1</div><div class="cd">2</div><div class="cd">3</div>
 <div class="cd">4</div><div class="cd">5</div><div class="cd">6</div><div class="cd">7</div><div class="cd">8</div><div class="cd">9</div><div class="cd">10</div>
@@ -160,21 +170,21 @@ select.inp{appearance:none;text-align-last:center;cursor:pointer}
 <div class="cd">25</div><div class="cd">26</div><div class="cd">27</div><div class="cd">28</div><div class="cd">29</div><div class="cd">30</div>
 </div></div>
 </div></div></div><div class="rod"></div></div>
-<div class="ttl a up d3" style="margin-top:14px">Cuenta atrás</div>
+<div class="ttl a up d3" style="margin-top:14px" data-i="countdown">Cuenta atrás</div>
 <div class="cdw a zm d3">
-<div class="ci"><div class="cn" id="cd-d">00</div><div class="cl">Días</div></div>
-<div class="ci"><div class="cn" id="cd-h">00</div><div class="cl">Hrs</div></div>
-<div class="ci"><div class="cn" id="cd-m">00</div><div class="cl">Min</div></div>
-<div class="ci"><div class="cn" id="cd-s">00</div><div class="cl">Seg</div></div>
+<div class="ci"><div class="cn" id="cd-d">00</div><div class="cl" data-i="days">Días</div></div>
+<div class="ci"><div class="cn" id="cd-h">00</div><div class="cl" data-i="hrs">Hrs</div></div>
+<div class="ci"><div class="cn" id="cd-m">00</div><div class="cl" data-i="min">Min</div></div>
+<div class="ci"><div class="cn" id="cd-s">00</div><div class="cl" data-i="sec">Seg</div></div>
 </div>
-<a class="btn a up d4" target="_blank" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=XV+A%C3%B1os+de+Ruth+Alfaro+Arenas&dates=20270417T230000Z/20270418T060000Z&location=458+W+Shaw+Ave,+Clovis,+CA+93612&details=Celebremos+juntos+este+d%C3%ADa+tan+especial">Agendar Evento</a>
+<a class="btn a up d4" id="calBtn" target="_blank" href="#" data-i="addCal">Agendar Evento</a>
 </section>
 
 <!-- Padres -->
 <section class="sec light">
 <svg class="ico a zm d1" viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-10-9.2C0.3 8.4 2 4.8 5.4 4.2 7.6 3.8 9.8 5 12 7.8 14.2 5 16.4 3.8 18.6 4.2 22 4.8 23.7 8.4 22 11.8 19.5 16.4 12 21 12 21z" stroke-linejoin="round"/></svg>
 <div class="scroll a zm d1"><div class="rod"></div><div class="paper"><div class="pin"><div class="pc">
-<div class="ttl">Con el amor de mis padres</div>
+<div class="ttl" data-i="parents">Con el amor de mis padres</div>
 <div class="nm">Delfina Arenas</div>
 </div></div></div><div class="rod"></div></div>
 </section>
@@ -182,104 +192,198 @@ select.inp{appearance:none;text-align-last:center;cursor:pointer}
 <!-- Itinerario -->
 <section class="sec blue">
 <svg class="ico a zm d1" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-<div class="ttl a up d1">Itinerario</div>
+<div class="ttl a up d1" data-i="itin">Itinerario</div>
 <div class="scroll a zm d2"><div class="rod"></div><div class="paper"><div class="pin"><div class="pc">
-<div class="tm" style="margin-top:0">4:00 p.m.</div><div class="ev">Recepción</div>
-<div class="tm" style="margin-top:30px">5:00 – 7:00 p.m.</div><div class="ev">Comida</div>
-<div class="tm" style="margin-top:30px">7:00 – 11:00 p.m.</div><div class="ev">Baile</div>
+<div class="tm" style="margin-top:0" data-i="t1">4:00 p.m.</div><div class="ev" data-i="e1">Recepción</div>
+<div class="tm" style="margin-top:30px" data-i="t2">5:00 – 7:00 p.m.</div><div class="ev" data-i="e2">Comida</div>
+<div class="tm" style="margin-top:30px" data-i="t3">7:00 – 11:00 p.m.</div><div class="ev" data-i="e3">Baile</div>
 </div></div></div><div class="rod"></div></div>
 </section>
 
 <!-- Ubicación -->
 <section class="sec light">
 <svg class="ico a zm d1" viewBox="0 0 24 24"><path d="M12 21s-6.5-5.9-6.5-11A6.5 6.5 0 0112 3.5 6.5 6.5 0 0118.5 10c0 5.1-6.5 11-6.5 11z" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.3"/></svg>
-<div class="ttl a up d1">Recepción · 4:00 p.m.</div>
+<div class="ttl a up d1" data-i="locTtl">Recepción · 4:00 p.m.</div>
 <div class="scroll a zm d2"><div class="rod"></div><div class="paper"><div class="pin"><div class="pc">
 <div class="big">458 W Shaw Ave</div>
 <p class="serif" style="font-size:20px">Clovis, CA 93612</p>
 <div class="map"><iframe src="https://www.google.com/maps?q=458+W+Shaw+Ave,+Clovis,+CA+93612&output=embed" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
-<a class="btn" target="_blank" href="https://www.google.com/maps/search/?api=1&query=458+W+Shaw+Ave+Clovis+CA+93612">Ver Ubicación</a>
+<a class="btn" target="_blank" href="https://www.google.com/maps/search/?api=1&query=458+W+Shaw+Ave+Clovis+CA+93612" data-i="viewLoc">Ver Ubicación</a>
 </div></div></div><div class="rod"></div></div>
 </section>
 
 <!-- Dress code -->
 <section class="sec blue">
 <svg class="ico a zm d1" viewBox="0 0 24 24"><path d="M9 3l3 2 3-2 4 3-2 3-2-1v11H8V8L6 9 4 6z" stroke-linejoin="round" stroke-linecap="round"/></svg>
-<div class="ttl a up d1">Código de vestimenta</div>
+<div class="ttl a up d1" data-i="dressTtl">Código de vestimenta</div>
 <div class="scroll a zm d2"><div class="rod"></div><div class="paper"><div class="pin"><div class="pc">
-<div class="big" style="font-family:'Cinzel',serif;letter-spacing:6px;font-size:36px;margin:8px 0 14px">FORMAL</div>
-<p class="serif" style="font-size:20px">Se solicita amablemente asistir de vestimenta formal.</p>
+<div class="big" style="font-family:'Cinzel',serif;letter-spacing:6px;font-size:36px;margin:8px 0 14px" data-i="dressBig">LIBRE</div>
+<p class="serif" style="font-size:20px" data-i="dressTxt">Puedes asistir con la vestimenta de tu preferencia.</p>
 </div></div></div><div class="rod"></div></div>
 </section>
 
 <!-- Mesa de regalos -->
 <section class="sec light">
 <svg class="ico a zm d1" viewBox="0 0 24 24"><path d="M20 12v9a1 1 0 01-1 1H5a1 1 0 01-1-1v-9M12 22V7M12 7H7.5a2.5 2.5 0 010-5C9.6 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 000-5C14.4 2 12 7 12 7z" stroke-linecap="round" stroke-linejoin="round"/></svg>
-<div class="ttl a up d1">Mesa de regalos</div>
+<div class="ttl a up d1" data-i="giftTtl">Mesa de regalos</div>
 <div class="scroll a zm d2"><div class="rod"></div><div class="paper"><div class="pin"><div class="pc">
-<p class="serif" style="font-size:20px">Tu presencia es mi mayor regalo, pero si deseas tener un detalle conmigo, estas son algunas ideas:</p>
-<div class="gl">Lluvia de sobres</div>
-<div class="chips"><span class="chip">Sobres</span><span class="chip">Gift cards</span></div>
-<div class="gl">Flores</div>
-<div class="chips"><span class="chip">Tulipanes</span><span class="chip">Lirios</span></div>
-<div class="gl">Mis favoritos</div>
-<div class="chips"><span class="chip">Joyas doradas</span><span class="chip">Bolsa Coach</span><span class="chip">Sandalias talla 5</span><span class="chip">Lululemon</span></div>
+<p class="serif" style="font-size:20px" data-i="giftTxt"></p>
+<div class="gl" data-i="g1">Lluvia de sobres</div>
+<div class="chips"><span class="chip" data-i="g1a">Sobres</span><span class="chip" data-i="g1b">Gift cards</span></div>
+<div class="gl" data-i="g2">Flores</div>
+<div class="chips"><span class="chip" data-i="g2a">Tulipanes</span><span class="chip" data-i="g2b">Lirios</span></div>
+<div class="gl" data-i="g3">Mis favoritos</div>
+<div class="chips"><span class="chip" data-i="g3a">Joyas doradas</span><span class="chip" data-i="g3b">Bolsa Coach</span><span class="chip" data-i="g3c">Sandalias talla 5</span><span class="chip" data-i="g3d">Lululemon</span></div>
 </div></div></div><div class="rod"></div></div>
 </section>
 
 <!-- Playlist -->
 <section class="sec blue">
 <svg class="ico a zm d1" viewBox="0 0 24 24"><path d="M9 18V5l11-2v13" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg>
-<div class="ttl a up d1">Música</div>
-<div class="big a up d2" style="font-size:34px">Nuestra Playlist</div>
-<p class="serif a up d3" style="margin:16px auto 30px;font-size:20px;color:var(--ink)">Ayúdame a crear el ambiente perfecto agregando tus canciones favoritas para la pista de baile.</p>
+<div class="ttl a up d1" data-i="musicTtl">Música</div>
+<div class="big a up d2" style="font-size:34px" data-i="playlist">Nuestra Playlist</div>
+<p class="serif a up d3" style="margin:16px auto 30px;font-size:20px;color:var(--ink)" data-i="playTxt"></p>
 <div class="a zm d4" style="width:100%;max-width:480px">
 <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/3Tai5pHMC6Et9yaMxznwOx?utm_source=generator&si=326be2778a274938" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe></div>
-<a class="btn a up d4" target="_blank" href="https://open.spotify.com/playlist/3Tai5pHMC6Et9yaMxznwOx?si=237db71136dc47af&pt=9c720be2ac9a98c36ee8488957618b57">Agregar Canciones</a>
+<a class="btn a up d4" target="_blank" href="https://open.spotify.com/playlist/3Tai5pHMC6Et9yaMxznwOx?si=237db71136dc47af&pt=9c720be2ac9a98c36ee8488957618b57" data-i="addSongs">Agregar Canciones</a>
 </section>
 
 <!-- Galería en vivo -->
 <section class="sec light">
 <svg class="ico a zm d1" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="14" rx="1.5"/><path d="M8 6l1.5-2.5h5L16 6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="13" r="3.5"/></svg>
-<div class="ttl a up d1">Momentos</div>
-<div class="big a up d2" style="font-size:34px">Galería en Vivo</div>
-<p class="serif a up d3" style="margin:20px auto">Captura la magia de esta celebración. Comparte todas las fotos y videos que tomes directamente en nuestro álbum digital.<br><br><span style="font-size:14px;font-family:'Montserrat',sans-serif;font-style:normal;font-weight:500">Te sugerimos tener instalada la app de <strong>Google Drive</strong> para subir tus archivos fácilmente.</span></p>
-<a class="btn a up d4" target="_blank" href="https://drive.google.com/drive/folders/1ogPdfNlCXHB4fJ2zb9rGs-uiwDOEH9qJ?usp=sharing">Subir mis Fotos</a>
+<div class="ttl a up d1" data-i="momTtl">Momentos</div>
+<div class="big a up d2" style="font-size:34px" data-i="gallery">Galería en Vivo</div>
+<p class="serif a up d3" style="margin:20px auto" data-i="galTxt"></p>
+<a class="btn a up d4" target="_blank" href="https://drive.google.com/drive/folders/1ogPdfNlCXHB4fJ2zb9rGs-uiwDOEH9qJ?usp=sharing" data-i="upload">Subir mis Fotos</a>
 </section>
 
 <!-- RSVP -->
 <section class="sec blue">
 <div id="pases" style="display:none;width:100%;margin-bottom:40px">
-<div class="ttl a up d1">Acceso al Evento</div>
+<div class="ttl a up d1" data-i="access">Acceso al Evento</div>
 <div class="tk a zm d2">
-<div class="tag" style="margin-bottom:16px">Boleto Especial</div>
-<div style="font-family:'Cormorant Garamond',serif;font-size:28px;font-style:italic;color:var(--deep);margin-bottom:14px">Invitado Especial</div>
-<div class="serif" style="font-size:19px;margin:0 auto 12px">Pases Asignados</div>
+<div class="tag" style="margin-bottom:16px" data-i="ticket">Boleto Especial</div>
+<div style="font-family:'Cormorant Garamond',serif;font-size:28px;font-style:italic;color:var(--deep);margin-bottom:14px" data-i="guest">Invitado Especial</div>
+<div class="serif" style="font-size:19px;margin:0 auto 12px" data-i="passes">Pases Asignados</div>
 <div id="tc" style="font-family:'Cinzel',serif;font-size:60px;font-weight:500;line-height:1">0</div>
-<div style="font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin-top:30px">Muestra esta pantalla al llegar</div>
+<div style="font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin-top:30px" data-i="show">Muestra esta pantalla al llegar</div>
 </div></div>
 
 <svg class="ico a zm d1" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="M3 6l9 7 9-7" stroke-linecap="round" stroke-linejoin="round"/></svg>
 <div class="ttl a up d1">RSVP</div>
-<div class="big a up d2" style="font-size:34px">Confirmar Asistencia</div>
-<p class="serif a up d3" style="margin:14px auto 34px;font-size:20px;color:var(--ink)">Agradeceremos tu confirmación lo antes posible.</p>
-<div class="fg a up d4"><input type="text" id="rn" class="inp" placeholder="Tu nombre y apellido"></div>
-<div class="fg a up d4"><select id="rs" class="inp"><option value="" disabled selected>¿Nos acompañarás?</option><option value="yes">Con gusto asistiré</option><option value="no">No me será posible asistir</option></select></div>
+<div class="big a up d2" style="font-size:34px" data-i="confirm">Confirmar Asistencia</div>
+<p class="serif a up d3" style="margin:14px auto 34px;font-size:20px;color:var(--ink)" data-i="confTxt">Agradeceremos tu confirmación lo antes posible.</p>
+<div class="fg a up d4"><input type="text" id="rn" class="inp" data-ph="phName" placeholder="Tu nombre y apellido"></div>
+<div class="fg a up d4"><select id="rs" class="inp"><option value="" disabled selected data-i="optAsk">¿Nos acompañarás?</option><option value="yes" data-i="optYes">Con gusto asistiré</option><option value="no" data-i="optNo">No me será posible asistir</option></select></div>
 <div class="fg a up d4"><select id="rg" class="inp" style="display:none"></select></div>
-<button onclick="sendRSVP()" class="btn a up d4" style="margin-bottom:64px">Confirmar por WhatsApp</button>
+<button onclick="sendRSVP()" class="btn a up d4" style="margin-bottom:64px" data-i="rsvpBtn">Confirmar por WhatsApp</button>
 
-<div class="ttl a up d1">Mensajes</div>
-<div class="big a up d2" style="font-size:34px">Muro de los Deseos</div>
-<div class="fg a up d3" style="margin-top:26px"><input type="text" id="wn" class="inp" placeholder="De parte de..."></div>
-<div class="fg a up d4"><textarea id="wm" class="inp" placeholder="Deja un lindo mensaje para Ruth..."></textarea></div>
-<button onclick="sendWish()" class="btn a up d4" style="margin-bottom:56px">Enviar Mensaje</button>
-<div class="script shine a zm d4" style="font-size:clamp(46px,13vw,64px);margin-top:10px">Con amor, Ruth</div>
+<div class="ttl a up d1" data-i="msgTtl">Mensajes</div>
+<div class="big a up d2" style="font-size:34px" data-i="wall">Muro de los Deseos</div>
+<div class="fg a up d3" style="margin-top:26px"><input type="text" id="wn" class="inp" data-ph="phFrom" placeholder="De parte de..."></div>
+<div class="fg a up d4"><textarea id="wm" class="inp" data-ph="phMsg" placeholder="Deja un lindo mensaje para Ruth..."></textarea></div>
+<button onclick="sendWish()" class="btn a up d4" style="margin-bottom:56px" data-i="sendMsg">Enviar Mensaje</button>
+<div class="script shine a zm d4" style="font-size:clamp(46px,13vw,64px);margin-top:10px" data-i="love">Con amor, Ruth</div>
 </section>
 </main>
 
 <footer class="foot">Invytia Premium Concierge</footer>
 
 <script>
+/* ===== Textos en ambos idiomas ===== */
+const T={
+es:{
+  title:'Mis XV Años - Ruth Alfaro Arenas',
+  envTag:'Mis XV Años',hint:'Tocar para abrir',
+  quote:'"Con la bendición de Dios y el amor de toda mi familia, me siento increíblemente feliz de haber llegado a este momento tan especial en mi vida.<br><br>Ahora comienza un nuevo camino que conduce a un mundo de sueños y esperanzas, los cuales, con fe, humildad y esperanza, deseo hacer realidad."',
+  honor:'Será un honor contar con tu presencia el',
+  dateBig:'Sábado 17 de Abril',month:'Abril',wd:['D','L','M','M','J','V','S'],
+  countdown:'Cuenta atrás',days:'Días',hrs:'Hrs',min:'Min',sec:'Seg',
+  addCal:'Agendar Evento',calTitle:'XV Años de Ruth Alfaro Arenas',calDet:'Celebremos juntos este día tan especial',
+  parents:'Con el amor de mis padres',
+  itin:'Itinerario',t1:'4:00 p.m.',e1:'Recepción',t2:'5:00 – 7:00 p.m.',e2:'Comida',t3:'7:00 – 11:00 p.m.',e3:'Baile',
+  locTtl:'Recepción · 4:00 p.m.',viewLoc:'Ver Ubicación',
+  dressTtl:'Código de vestimenta',dressBig:'LIBRE',dressTxt:'Puedes asistir con la vestimenta de tu preferencia.',
+  giftTtl:'Mesa de regalos',giftTxt:'Tu presencia es mi mayor regalo, pero si deseas tener un detalle conmigo, estas son algunas ideas:',
+  g1:'Lluvia de sobres',g1a:'Sobres',g1b:'Gift cards',g2:'Flores',g2a:'Tulipanes',g2b:'Lirios',
+  g3:'Mis favoritos',g3a:'Joyas doradas',g3b:'Bolsa Coach',g3c:'Sandalias talla 5',g3d:'Lululemon',
+  musicTtl:'Música',playlist:'Nuestra Playlist',playTxt:'Ayúdame a crear el ambiente perfecto agregando tus canciones favoritas para la pista de baile.',addSongs:'Agregar Canciones',
+  momTtl:'Momentos',gallery:'Galería en Vivo',
+  galTxt:'Captura la magia de esta celebración. Comparte todas las fotos y videos que tomes directamente en nuestro álbum digital.<br><br><span style="font-size:14px;font-family:\'Montserrat\',sans-serif;font-style:normal;font-weight:500">Te sugerimos tener instalada la app de <strong>Google Drive</strong> para subir tus archivos fácilmente.</span>',
+  upload:'Subir mis Fotos',
+  access:'Acceso al Evento',ticket:'Boleto Especial',guest:'Invitado Especial',passes:'Pases Asignados',show:'Muestra esta pantalla al llegar',
+  confirm:'Confirmar Asistencia',confTxt:'Agradeceremos tu confirmación lo antes posible.',
+  phName:'Tu nombre y apellido',optAsk:'¿Nos acompañarás?',optYes:'Con gusto asistiré',optNo:'No me será posible asistir',
+  howMany:'¿Cuántas personas asisten?',person:n=>`${n} persona${n>1?'s':''}`,rsvpBtn:'Confirmar por WhatsApp',
+  msgTtl:'Mensajes',wall:'Muro de los Deseos',phFrom:'De parte de...',phMsg:'Deja un lindo mensaje para Ruth...',sendMsg:'Enviar Mensaje',love:'Con amor, Ruth',
+  alertRsvp:'Por favor, ingresa tu nombre y selecciona una opción.',alertGuests:'Por favor, indica cuántas personas asistirán.',alertWish:'Por favor, ingresa tu nombre y tu mensaje.',
+  waYes:(n,g)=>`¡Hola! Soy ${n}. Sí, confirmo con gusto mi asistencia a los XV años de Ruth Alfaro Arenas. Seremos ${g} persona(s) en total.`,
+  waNo:n=>`¡Hola! Soy ${n}. Lamentablemente no me será posible asistir a los XV años de Ruth Alfaro Arenas. Agradezco mucho la invitación.`,
+  waWish:(n,w)=>`Hola Ruth, soy ${n}. Te envío este mensaje con mucho cariño:\n\n"${w}"`
+},
+en:{
+  title:'My Quinceañera - Ruth Alfaro Arenas',
+  envTag:'My Quinceañera',hint:'Tap to open',
+  quote:'"With God\'s blessing and the love of my whole family, I feel incredibly happy to have reached this very special moment in my life.<br><br>Now begins a new path that leads to a world of dreams and hopes, which, with faith, humility and hope, I wish to make come true."',
+  honor:'It will be an honor to have you with us on',
+  dateBig:'Saturday, April 17',month:'April',wd:['S','M','T','W','T','F','S'],
+  countdown:'Countdown',days:'Days',hrs:'Hrs',min:'Min',sec:'Sec',
+  addCal:'Add to Calendar',calTitle:"Ruth Alfaro Arenas' Quinceañera",calDet:"Let's celebrate this very special day together",
+  parents:'With the love of my parents',
+  itin:'Schedule',t1:'4:00 p.m.',e1:'Reception',t2:'5:00 – 7:00 p.m.',e2:'Lunch',t3:'7:00 – 11:00 p.m.',e3:'Dance',
+  locTtl:'Reception · 4:00 p.m.',viewLoc:'View Location',
+  dressTtl:'Dress code',dressBig:'FREE',dressTxt:'Feel free to wear whatever you like.',
+  giftTtl:'Gift registry',giftTxt:'Your presence is my greatest gift, but if you would like to give me something, here are a few ideas:',
+  g1:'Envelope shower',g1a:'Envelopes',g1b:'Gift cards',g2:'Flowers',g2a:'Tulips',g2b:'Lilies',
+  g3:'My favorites',g3a:'Gold jewelry',g3b:'Coach bag',g3c:'Sandals size 5',g3d:'Lululemon',
+  musicTtl:'Music',playlist:'Our Playlist',playTxt:'Help me create the perfect atmosphere by adding your favorite songs for the dance floor.',addSongs:'Add Songs',
+  momTtl:'Moments',gallery:'Live Gallery',
+  galTxt:'Capture the magic of this celebration. Share all the photos and videos you take directly in our digital album.<br><br><span style="font-size:14px;font-family:\'Montserrat\',sans-serif;font-style:normal;font-weight:500">We suggest having the <strong>Google Drive</strong> app installed to upload your files easily.</span>',
+  upload:'Upload my Photos',
+  access:'Event Access',ticket:'Special Ticket',guest:'Special Guest',passes:'Assigned Passes',show:'Show this screen upon arrival',
+  confirm:'RSVP',confTxt:'We would appreciate your confirmation as soon as possible.',
+  phName:'Your first and last name',optAsk:'Will you join us?',optYes:'I will gladly attend',optNo:'I will not be able to attend',
+  howMany:'How many people are attending?',person:n=>`${n} guest${n>1?'s':''}`,rsvpBtn:'Confirm via WhatsApp',
+  msgTtl:'Messages',wall:'Wishes Wall',phFrom:'From...',phMsg:'Leave a lovely message for Ruth...',sendMsg:'Send Message',love:'With love, Ruth',
+  alertRsvp:'Please enter your name and select an option.',alertGuests:'Please indicate how many people will attend.',alertWish:'Please enter your name and your message.',
+  waYes:(n,g)=>`Hello! I'm ${n}. Yes, I gladly confirm my attendance to Ruth Alfaro Arenas' quinceañera. There will be ${g} guest(s) in total.`,
+  waNo:n=>`Hello! I'm ${n}. Unfortunately I won't be able to attend Ruth Alfaro Arenas' quinceañera. Thank you so much for the invitation.`,
+  waWish:(n,w)=>`Hello Ruth, I'm ${n}. I'm sending you this message with lots of love:\n\n"${w}"`
+}};
+
+let lang='es';
+try{lang=localStorage.getItem('lang')||'es'}catch(e){}
+if(!T[lang])lang='es';
+
+function buildGuests(){
+  const rg=document.getElementById('rg');
+  if(rg.style.display==='none')return;
+  const prev=rg.value,d=T[lang];
+  rg.innerHTML=`<option value="" disabled selected>${d.howMany}</option>`;
+  for(let i=1;i<=pases;i++)rg.innerHTML+=`<option value="${i}">${d.person(i)}</option>`;
+  if(prev)rg.value=prev;
+}
+function setCalLink(){
+  const d=T[lang];
+  document.getElementById('calBtn').href='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(d.calTitle)+'&dates=20270417T230000Z/20270418T060000Z&location='+encodeURIComponent('458 W Shaw Ave, Clovis, CA 93612')+'&details='+encodeURIComponent(d.calDet);
+}
+function applyLang(){
+  const d=T[lang];
+  document.documentElement.lang=lang;document.title=d.title;
+  document.querySelectorAll('[data-i]').forEach(el=>{const v=d[el.dataset.i];if(v!==undefined)el.innerHTML=v});
+  document.querySelectorAll('[data-ph]').forEach(el=>el.placeholder=d[el.dataset.ph]);
+  document.querySelectorAll('[data-wd]').forEach(el=>el.textContent=d.wd[el.dataset.wd]);
+  document.querySelectorAll('#lang span').forEach(s=>s.classList.toggle('act',s.dataset.l===lang));
+  setCalLink();buildGuests();
+}
+function toggleLang(){
+  lang=lang==='es'?'en':'es';
+  try{localStorage.setItem('lang',lang)}catch(e){}
+  applyLang();
+}
+document.getElementById('lang').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();toggleLang()}});
+
+/* ===== Música ===== */
 const bg=document.getElementById('bg'),ip=document.getElementById('ip'),ia=document.getElementById('ia');
 let playing=false;
 function setIcons(){ip.style.display=playing?'none':'block';ia.style.display=playing?'block':'none'}
@@ -339,22 +443,22 @@ if(pases>0){document.getElementById('pases').style.display='block';document.getE
 const rs=document.getElementById('rs'),rg=document.getElementById('rg');
 rs.addEventListener('change',e=>{
   if(e.target.value==='yes'){
-    rg.style.display='block';
-    rg.innerHTML='<option value="" disabled selected>¿Cuántas personas asisten?</option>';
-    for(let i=1;i<=pases;i++)rg.innerHTML+=`<option value="${i}">${i} persona${i>1?'s':''}</option>`;
+    rg.style.display='block';rg.value='';buildGuests();
   }else{rg.style.display='none';rg.value=''}
 });
 function sendRSVP(){
+  const d=T[lang];
   const n=document.getElementById('rn').value.trim(),s=rs.value,g=rg.value;
-  if(!n||!s){alert("Por favor, ingresa tu nombre y selecciona una opción.");return}
-  if(s==='yes'&&!g){alert("Por favor, indica cuántas personas asistirán.");return}
-  const m=s==='yes'?`¡Hola! Soy ${n}. Sí, confirmo con gusto mi asistencia a los XV años de Ruth Alfaro Arenas. Seremos ${g} persona(s) en total.`:`¡Hola! Soy ${n}. Lamentablemente no me será posible asistir a los XV años de Ruth Alfaro Arenas. Agradezco mucho la invitación.`;
+  if(!n||!s){alert(d.alertRsvp);return}
+  if(s==='yes'&&!g){alert(d.alertGuests);return}
+  const m=s==='yes'?d.waYes(n,g):d.waNo(n);
   window.open(`https://wa.me/${wa}?text=${encodeURIComponent(m)}`,'_blank');
 }
 function sendWish(){
+  const d=T[lang];
   const n=document.getElementById('wn').value.trim(),w=document.getElementById('wm').value.trim();
-  if(!n||!w){alert("Por favor, ingresa tu nombre y tu mensaje.");return}
-  window.open(`https://wa.me/${wa}?text=${encodeURIComponent(`Hola Ruth, soy ${n}. Te envío este mensaje con mucho cariño:\n\n"${w}"`)}`,'_blank');
+  if(!n||!w){alert(d.alertWish);return}
+  window.open(`https://wa.me/${wa}?text=${encodeURIComponent(d.waWish(n,w))}`,'_blank');
 }
 
 // pergaminos: se despliegan hacia abajo al hacer scroll
@@ -385,6 +489,8 @@ function tick(){
   requestAnimationFrame(tick);
 }
 requestAnimationFrame(tick);
+
+applyLang();
 </script>
 </body>
 </html>
